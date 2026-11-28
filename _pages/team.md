@@ -90,18 +90,25 @@ author_profile: true
   </tr>
 </table>
 
-## Research assistants
+## Research Visitors and Research Assistants
 
 <table style="border-collapse: collapse; border: none; table-layout: fixed ; width: 100%;">
   <tr style="border: none;">
 <td style="text-align: center; border: none">
 <img style="height:200px" src="../images/Sara.jpg">
 </td>
+<td style="text-align: center; border: none">
+<img style="height:200px" src="../images/Giulia.jpeg">
+</td>
 </tr>
 <tr style="border: none;">
   <td style="text-align: center; border: none">  
     <p><b><a href="https://nl.linkedin.com/in/sara-abesova-717231280">Sara Abesova</a></b>, 2026-<br/>
     Knowledge-based reasoning about memes</p>
+  </td>
+  <td style="text-align: center; border: none">  
+    <p><b><a href="https://dott-informatica.campusnet.unito.it/do/studenti.pl/Show?_id=802321#profilo">Giulia Concourde</a></b>, 2026-<br/>
+    Knowledge management with LLMs and KGs</p>
   </td>
 <td style="text-align: center; border: none">  
   </td>
