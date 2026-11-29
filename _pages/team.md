@@ -107,7 +107,7 @@ author_profile: true
     Knowledge-based reasoning about memes</p>
   </td>
   <td style="text-align: center; border: none">  
-    <p><b><a href="https://dott-informatica.campusnet.unito.it/do/studenti.pl/Show?_id=802321#profilo">Giulia Concourde</a></b>, 2026-<br/>
+    <p><b><a href="https://dott-informatica.campusnet.unito.it/do/studenti.pl/Show?_id=802321#profilo">Giulia Coucourde</a></b>, 2026-<br/>
     Knowledge management with LLMs and KGs</p>
   </td>
 <td style="text-align: center; border: none">  
